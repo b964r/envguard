@@ -1,0 +1,19 @@
+{
+  "name": "envguard",
+  "version": "0.1.0",
+  "description": "Lint and compare .env files: catch missing, extra, empty and duplicate keys before they break your deploy.",
+  "bin": { "envguard": "bin/envguard.js" },
+  "main": "lib/index.js",
+  "files": ["bin", "lib"],
+  "scripts": {
+    "test": "node --test",
+    "lint": "node --check bin/envguard.js && node --check lib/index.js && node --check lib/parse.js && node --check lib/lint.js"
+  },
+  "engines": { "node": ">=18" },
+  "keywords": ["env", "dotenv", "dotenv-linter", "environment", "configuration", "cli", "lint", "ci", "devops"],
+  "license": "MIT",
+  "author": "b964r",
+  "repository": { "type": "git", "url": "https://github.com/b964r/envguard.git" },
+  "bugs": { "url": "https://github.com/b964r/envguard/issues" },
+  "homepage": "https://github.com/b964r/envguard#readme"
+}
